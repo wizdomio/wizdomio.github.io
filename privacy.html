@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wizdomio - Privacy Policy</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: #263238;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+    }
+    main {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+    }
+    h1, h2 { color: #174b72; }
+    h1 { font-size: 30px; }
+    h2 { font-size: 20px; margin-top: 30px; }
+    a { color: #1769aa; }
+    footer { margin-top: 35px; color: #667; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Wizdomio Privacy Policy</h1>
+  <p><strong>Original policy:</strong> November 9, 2026. <strong>Technical information updated:</strong> December 13, 2026.</p>
+  <p>This technical update describes the v104 implementation. Earlier testing versions may behave differently. It supplements the existing policy; the complete assessment of legal bases, provider roles and international transfers is still being finalized.</p>
+
+  <p>Wizdomio is a home construction planning, project
+  management and budgeting application developed by an
+  independent developer. We respect user privacy and aim
+  to minimize the collection of personal information.</p>
+
+  <h2>1. Information You Enter</h2>
+  <p>Wizdomio allows you to manage construction projects,
+  budgets, expenses, contractors, invoices, tasks,
+  attachments and related information. This information
+  is entered voluntarily by the user.</p>
+
+  <h2>2. Local Data Storage</h2>
+  <p>Project information is primarily stored locally
+  on your device. Wizdomio does not require account
+  registration or login, and project information is not
+  automatically uploaded to a Wizdomio cloud account.</p>
+
+  <p>Users may create backups or export project data.
+  When you choose to share or save exported files using
+  external applications or cloud storage providers,
+  those services may process the transferred information
+  according to their own privacy policies.</p>
+
+  <p>Wizdomio does not encrypt exported project backups. When you choose to open a PDF, v104 creates a temporary local copy and gives the selected compatible viewer temporary read access to that file. Wizdomio does not upload that PDF to its servers. The viewer may process it under its own policy. On subsequent PDF openings, Wizdomio attempts to remove temporary copies older than 24 hours; this is not a guaranteed deletion deadline.</p>
+
+  <h2>3. Device and Technical Information</h2>
+  <p>In v104, Android ID is read at startup to derive a device identifier used for local and server licence verification. Trial activation or renewal sends a derived identifier, a one-time challenge and Google Play Integrity proof to our verification service. The service keeps a pseudonymized device record and first activation time to prevent repeated trials. These records are not anonymous. Play Integrity processes app, request and device integrity information; see <a href="https://developer.android.com/google/play/integrity">Google Play Integrity</a>.</p>
+  <p>Network infrastructure may process IP addresses, timestamps and technical metadata, including user agents. Wizdomio contains no advertising. Sentry and Firebase Analytics were not found in the reviewed v104 candidate. Google Play Billing can automatically transmit technical diagnostics about API outcomes, errors and connectivity to Google to improve billing and troubleshooting. A network test observed an encrypted connection consistent with that purpose; the exact contents and retention of this SDK telemetry have not been established. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+  <h2>4. Payments and Purchases</h2>
+  <p>Wizdomio offers a one-time Pro purchase through Google Play where available. Purchase and restoration verification may involve the product ID, purchase token, derived device identifier and integrity proof. The service stores an encrypted purchase token, pseudonymized licence records and revocation records. Signed licence credentials are also stored on the device. Existing purchases may be checked automatically at startup or resume, without pressing Restore purchase. The app does not directly receive payment card numbers. Project records and attachments are not included in the licensing requests.</p>
+  <p>When separate Google Play reviewer access is enabled, the app sends a reviewer code, derived device identifier and random challenge to the verification service to obtain a temporary signed session. The reviewed implementation holds the session in app memory, for at most 24 hours, and does not store reviewer sessions in the licensing database.</p>
+
+  <h2>5. Permissions</h2>
+  <p>Wizdomio may request permissions necessary for
+  features such as notifications and accessing files
+  selected by the user. Permissions can be managed
+  through Android device settings.</p>
+
+  <h2>6. Data Sharing</h2>
+  <p>Wizdomio does not sell user information and does
+  not use third-party advertising networks.</p>
+
+  <p>Project data is not intentionally shared with third
+  parties by the developer during ordinary local use.
+  Users control when they export or share their data.
+  External platform services, including Google Play,
+  may independently process information required to
+  provide their services.</p>
+
+  <p>Licensing uses Google Play, Play Integrity, Google Cloud Run and Firestore. The Cloud Run services and production Firestore database are configured in Frankfurt, Germany. Log buckets have a global location. Access or processing outside the EEA may occur. Google Cloud's <a href="https://cloud.google.com/terms/data-processing-addendum/">Data Processing Addendum</a> provides transfer safeguards where applicable; their application to each processing flow and Google's separate SDK processing is still being assessed. Contact support for information about safeguards.</p>
+
+  <h2>7. Data Retention and Deletion</h2>
+  <p>Locally stored project information remains on
+  the device until deleted by the user or removed
+  through device or application management.</p>
+
+  <p>Users can delete their project information using
+  the application's privacy and data management
+  features. Uninstalling the application generally
+  removes its local data, subject to Android backup
+  and restoration behavior.</p>
+
+  <p>Exported backups and files saved outside Wizdomio
+  must be deleted separately from their storage
+  locations.</p>
+
+  <p>Trial identifiers are intended to be kept only while necessary to prevent repeated trial abuse, and licence records while needed to provide and verify entitlements. A yearly necessity review is planned. Retention of revocation or other records requires separate justification. Verification challenges expire logically after two minutes and privacy-request invitations after 24 hours. Physical deletion by Firestore TTL is not immediate or guaranteed at a fixed time. Configured operational logs are retained for 30 days and mandatory audit logs for 400 days. Daily database backups expire after seven days. The retention policy for support requests is 12 months after closure, subject to justified exceptions.</p>
+  <p>To request access, correction, erasure, restriction, portability or object to processing, contact support. Requests are considered individually and proportionate verification may be required. If a request involves a lost device, contact us to discuss alternative verification. Confirmation in the app links records; it does not automatically erase them or change a licence. Do not send passwords, purchase tokens or project backups. You may complain to <a href="https://azop.hr/">AZOP</a> or another competent supervisory authority. See <a href="delete-data.html">data deletion instructions</a>.</p>
+
+  <h2>8. Security</h2>
+  <p>We aim to protect user information through
+  appropriate application security practices.
+  However, no electronic storage system can guarantee
+  absolute security. Users are encouraged to protect
+  their devices and backups.</p>
+
+  <p>Licensing requests use HTTPS; stored purchase tokens are encrypted and server access is restricted. Automated licence verification affects trial activation and editing. If you believe access was wrongly denied, contact support for individual review.</p>
+
+  <h2>9. Children's Privacy</h2>
+  <p>Wizdomio is intended for adult project planning and is not directed toward children. We do not knowingly solicit personal
+  information from children.</p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>This Privacy Policy may be updated to reflect
+  changes to the application, its services or
+  applicable requirements. Updated versions will
+  be published on this page.</p>
+
+  <h2>11. Contact</h2>
+  <p>Wizdomio is provided by an individual based in Croatia who uses the AGGix developer account on Google Play.</p>
+  <p>Data controller (legal identity): Antonio Gičić. For privacy-related questions, data requests or concerns, please use the dedicated contact below.</p>
+  <p>Email: <a href="mailto:wizdomio95@gmail.com">wizdomio95@gmail.com</a></p>
+  <p><a href="delete-data.html">Request data deletion</a></p>
+
+  <footer>
+    <p>Wizdomio &copy; 2026. All rights reserved.</p>
+  </footer>
+</main>
+</body>
+</html>
