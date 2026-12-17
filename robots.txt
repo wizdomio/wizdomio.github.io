@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://wizdomio.github.io/sitemap.xml
